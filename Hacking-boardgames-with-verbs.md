@@ -3,6 +3,6 @@
 * RGB (?): https://www.youtube.com/watch?v=5rwHFxe_Gqg by Diego
 * Barricade: https://www.youtube.com/watch?v=yMztdGqL3Sw by Moses
 * The leopard game: https://www.youtube.com/watch?v=QeBf74iUsSA by Kosuke
-
+* Yote: https://youtu.be/2mOQ5FHdXKA by Ram and Nurul
 
 
